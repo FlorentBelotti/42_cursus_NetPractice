@@ -92,7 +92,7 @@ The NetPractice project is a practical introduction to networking. There is no c
 ### Conclusion![---------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 <section id="conclusion">
 
-<p>NetPractice is a short project compared with the rest of the common core, but it is the first one about networking, before ft_irc and webserv. Solving the levels by hand is a way to learn how addresses, masks, and routes fit together.</p>
+<p>NetPractice is a short project compared with the rest of the common core, but it is the first one about networking, before ft_irc (or webserv, the other project offered at the same stage). Solving the levels by hand is a way to learn how addresses, masks, and routes fit together.</p>
 </section>
 </div>
 
